@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abi Tracker</title>
+  <title>Abi Tracker | GitHub Pages</title>
+  <meta name="description" content="GitHub-Pages-fertiger Abi Tracker mit Übersicht, Tages-Tracking, Lernzeit, News und TradingView-Tab." />
   <meta name="theme-color" content="#0f172a" />
   <style>
     :root {
@@ -107,6 +108,34 @@
       color: var(--muted-2);
       font-size: 14px;
       margin-bottom: 8px;
+    }
+
+
+    .overview {
+      margin-bottom: 22px;
+      padding: 20px;
+    }
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .overview-card {
+      padding: 16px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+    }
+    .overview-card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+    }
+    .overview-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
     }
 
     .tabs {
@@ -355,7 +384,7 @@
     @media (max-width: 1180px) {
       .grid-4 { grid-template-columns: repeat(2, 1fr); }
       .grid-main, .grid-main-2, .grid-main-3, .grid-main-4 { grid-template-columns: 1fr; }
-      .subject-grid { grid-template-columns: 1fr; }
+      .subject-grid, .overview-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 900px) {
       .day-cards { grid-template-columns: repeat(2, 1fr); }
@@ -377,11 +406,40 @@
       <div>
         <div class="badge">🎓 Abitur Tracking Dashboard</div>
         <h1>Dein Abi. Dein System.</h1>
-        <p>Trage Lernzeit direkt ein, tracke deinen Fortschritt pro Fach, behalte deine Prüfungen im Blick und nutze zusätzlich einen Trading-Tab mit Live-Chart.</p>
+        <p>GitHub-Pages-fertiger Abi Tracker: Trage Lernzeit direkt ein, tracke deinen Fortschritt pro Fach, behalte deine Prüfungen im Blick und nutze zusätzlich einen Trading-Tab mit Live-Chart.</p>
       </div>
       <div class="motivation">
         <div class="label">Heute zählt</div>
         <div id="motivationLine"></div>
+      </div>
+    </section>
+
+
+    <section class="panel overview">
+      <div class="row-between">
+        <div>
+          <h2 class="panel-title">Übersicht</h2>
+          <p class="panel-desc">Das ist die GitHub-Pages-Version deiner Website. Du brauchst nur die Dateien in ein Repository hochzuladen und GitHub Pages zu aktivieren.</p>
+        </div>
+        <div class="pill">GitHub-ready</div>
+      </div>
+      <div class="overview-grid">
+        <div class="overview-card">
+          <h3>Was die Website kann</h3>
+          <p>Tages-Tracking, schneller Zeiteintrag, Lernblöcke, Wochensoll, Prüfungs-Countdown, News und TradingView-Tab.</p>
+        </div>
+        <div class="overview-card">
+          <h3>Was gespeichert wird</h3>
+          <p>Deine Daten werden lokal im Browser gespeichert. Wenn du dasselbe Gerät und denselben Browser nutzt, bleiben deine Einträge erhalten.</p>
+        </div>
+        <div class="overview-card">
+          <h3>Für GitHub Pages</h3>
+          <p>Die Seite ist als statische HTML-Datei gebaut. Kein Build-Schritt, kein npm, kein extra Framework nötig.</p>
+        </div>
+        <div class="overview-card">
+          <h3>Wie du startest</h3>
+          <p>ZIP entpacken, Dateien in GitHub hochladen, dann unter Settings → Pages den Branch <strong>main</strong> auswählen.</p>
+        </div>
       </div>
     </section>
 
@@ -566,6 +624,11 @@
         </div>
       </div>
     </section>
+
+    <div class="footer-box" style="margin-top:22px">
+      GitHub-Hinweis: Wenn du diese Website in ein Repository hochlädst, funktioniert sie direkt als statische Seite. Für die Veröffentlichung brauchst du nur GitHub Pages zu aktivieren.
+    </div>
+
   </div>
 
   <script>
